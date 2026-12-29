@@ -91,9 +91,13 @@ Latest news:
     - Median multiscale transform.
     - Experimental HDR wavelet transforms.
 
-  - March 10, 2025: Version 3.0.0.
+  - March 10, 2026: Version 3.0.0.
 
     - Split the core post-processing modules as a separate package eQuimage.
     - New experimental HDR multiscale transforms (:py:meth:`HDRMT_engine <equimage.image_hdr.MixinImage.HDRMT_engine>`).
     - Star masks (:py:meth:`star_masks <equimage.image_stars.MixinImage.star_masks>`).
     - Various cosmetic fixes.
+
+  - Decemmber 29, 2026: eQuimage version 3.1.0 / eQuimageLab version 3.0.0.
+
+    - Added StarNet2 support.
