@@ -392,6 +392,7 @@ The stars can be removed from an image with `Starnet++ <https://www.starnetastro
 .. autosummary::
 
    starnet
+   starnet2
    resynthetize_stars_siril
    reduce_stars
 
