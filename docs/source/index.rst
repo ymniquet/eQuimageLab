@@ -98,6 +98,6 @@ Latest news:
     - Star masks (:py:meth:`star_masks <equimage.image_stars.MixinImage.star_masks>`).
     - Various cosmetic fixes.
 
-  - Decemmber 29, 2026: eQuimage version 3.1.0 / eQuimageLab version 3.0.0.
+  - December 29, 2026: eQuimage version 3.0.1 / eQuimageLab version 3.0.0.
 
     - Added StarNet2 support.
